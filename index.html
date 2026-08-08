@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ChargelPay Inc — The Company Behind Aywa</title>
+<meta name="description" content="ChargelPay Inc is the company behind Aywa, the freight-payment platform for West African logistics. Carriers paid in 24 hours through regulated partner banks. Offices in Dakar and Abidjan.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://chargelpay.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://chargelpay.com/">
+<meta property="og:site_name" content="ChargelPay Inc">
+<meta property="og:title" content="ChargelPay Inc — The Company Behind Aywa">
+<meta property="og:description" content="ChargelPay Inc builds and operates Aywa, the freight-payment platform for West African logistics. Carriers paid in 24 hours through regulated partner banks.">
+<meta name="theme-color" content="#0B1F3B">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "ChargelPay Inc",
+  "url": "https://chargelpay.com",
+  "email": "contact@chargelpay.com",
+  "brand": { "@type": "Brand", "name": "Aywa", "url": "https://aywa.finance" },
+  "sameAs": ["https://aywa.finance", "https://www.linkedin.com/company/aywa-finance/"]
+}
+</script>
+<style>
+  :root {
+    --navy: #0B1F3B;
+    --navy-2: #122C52;
+    --ink: #1B2432;
+    --muted: #5A6678;
+    --line: #E4E8EF;
+    --bg: #FFFFFF;
+    --bg-soft: #F6F8FB;
+    --accent: #F2A93B;
+    --accent-dark: #C9820F;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  a { color: var(--navy); }
+
+  /* Header */
+  header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(255,255,255,0.92); backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .logo { font-weight: 800; font-size: 18px; letter-spacing: 0.02em; color: var(--navy); text-decoration: none; }
+  .logo span { color: var(--accent-dark); }
+  nav.links { display: flex; gap: 28px; }
+  nav.links a { text-decoration: none; font-size: 14.5px; color: var(--muted); font-weight: 500; }
+  nav.links a:hover { color: var(--navy); }
+  @media (max-width: 720px) { nav.links { display: none; } }
+
+  /* Hero */
+  .hero { background: linear-gradient(180deg, var(--navy) 0%, var(--navy-2) 100%); color: #fff; padding: 96px 0 88px; }
+  .kicker {
+    display: inline-block; font-size: 12.5px; font-weight: 700; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--accent); margin-bottom: 18px;
+  }
+  .hero h1 { font-size: clamp(32px, 5vw, 52px); line-height: 1.12; font-weight: 800; max-width: 720px; }
+  .hero p.lead { margin-top: 22px; font-size: 19px; color: #C7D2E4; max-width: 640px; }
+  .cta-row { margin-top: 34px; display: flex; gap: 14px; flex-wrap: wrap; }
+  .btn {
+    display: inline-block; text-decoration: none; font-weight: 700; font-size: 15.5px;
+    padding: 13px 26px; border-radius: 10px; transition: opacity .15s ease;
+  }
+  .btn:hover { opacity: 0.88; }
+  .btn-accent { background: var(--accent); color: var(--navy); }
+  .btn-ghost { border: 1.5px solid rgba(255,255,255,0.45); color: #fff; }
+
+  /* Sections */
+  section { padding: 80px 0; }
+  section.soft { background: var(--bg-soft); }
+  .tag {
+    display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--accent-dark); margin-bottom: 14px;
+  }
+  h2 { font-size: clamp(26px, 3.6vw, 36px); line-height: 1.2; font-weight: 800; color: var(--navy); max-width: 680px; }
+  .sub { margin-top: 16px; font-size: 17px; color: var(--muted); max-width: 660px; }
+
+  .grid { display: grid; gap: 22px; margin-top: 44px; }
+  .grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
+  .grid.cols-4 { grid-template-columns: repeat(4, 1fr); }
+  @media (max-width: 860px) { .grid.cols-3, .grid.cols-4 { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 560px) { .grid.cols-3, .grid.cols-4 { grid-template-columns: 1fr; } }
+
+  .card {
+    background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 26px;
+  }
+  .soft .card { box-shadow: 0 1px 2px rgba(11,31,59,0.04); }
+  .card h3 { font-size: 17px; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+  .card p { font-size: 15px; color: var(--muted); }
+  .step-num {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 34px; height: 34px; border-radius: 50%;
+    background: var(--navy); color: var(--accent); font-weight: 800; font-size: 14.5px;
+    margin-bottom: 14px;
+  }
+
+  /* Product band */
+  .product-band {
+    margin-top: 44px; background: var(--navy); color: #fff; border-radius: 18px;
+    padding: 44px; display: flex; align-items: center; justify-content: space-between;
+    gap: 28px; flex-wrap: wrap;
+  }
+  .product-band .aywa-mark { font-size: 30px; font-weight: 800; letter-spacing: 0.01em; }
+  .product-band .aywa-mark small { display: block; font-size: 14px; font-weight: 500; color: #C7D2E4; margin-top: 6px; letter-spacing: 0; }
+  .product-links { display: flex; gap: 12px; flex-wrap: wrap; }
+
+  /* Stats */
+  .stats { display: flex; gap: 48px; margin-top: 40px; flex-wrap: wrap; }
+  .stat b { display: block; font-size: 34px; font-weight: 800; color: var(--navy); }
+  .stat span { font-size: 14px; color: var(--muted); }
+
+  /* Contact */
+  .offices { margin-top: 40px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  @media (max-width: 860px) { .offices { grid-template-columns: 1fr; } }
+  .office h3 { font-size: 15px; font-weight: 700; color: var(--navy); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 8px; }
+  .office p { font-size: 15px; color: var(--muted); }
+  .contact-line { margin-top: 36px; font-size: 16px; }
+  .contact-line a { font-weight: 700; }
+
+  /* Legal */
+  .legal-block h3 { font-size: 16px; font-weight: 700; color: var(--navy); margin: 26px 0 8px; }
+  .legal-block p { font-size: 14.5px; color: var(--muted); max-width: 760px; }
+
+  /* Footer */
+  footer { background: var(--navy); color: #C7D2E4; padding: 44px 0; font-size: 14px; }
+  .foot { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; align-items: center; }
+  footer a { color: #C7D2E4; text-decoration: none; }
+  footer a:hover { color: #fff; }
+  .foot-links { display: flex; gap: 22px; flex-wrap: wrap; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">CHARGEL<span>PAY</span> INC</a>
+    <nav class="links">
+      <a href="#company">Company</a>
+      <a href="#product">Product</a>
+      <a href="#how">How it works</a>
+      <a href="#compliance">Compliance</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <div class="hero">
+    <div class="wrap">
+      <span class="kicker">ChargelPay Inc · The company behind Aywa</span>
+      <h1>Financial infrastructure for West African logistics.</h1>
+      <p class="lead">ChargelPay Inc builds and operates <strong>Aywa</strong>, the freight-payment platform that gets carriers paid in 24 hours instead of 30+ days — at zero cost to shippers, through regulated partner banks.</p>
+      <div class="cta-row">
+        <a class="btn btn-accent" href="https://aywa.finance">Visit aywa.finance</a>
+        <a class="btn btn-ghost" href="#contact">Contact us</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="company">
+    <div class="wrap">
+      <span class="tag">Company</span>
+      <h2>Freight doesn't wait. Neither should the people who move it.</h2>
+      <p class="sub">ChargelPay Inc is a United States (Delaware) incorporated technology company. We design, build, and operate financial products for the logistics sector in West Africa, where the freight market exceeds US$27&nbsp;billion yet carriers routinely wait weeks — sometimes months — to be paid for completed deliveries.</p>
+      <p class="sub">Our first product, Aywa, closes that gap. When a carrier's cash is stuck in unpaid invoices, trucks stay parked and supply chains slow down. Aywa turns validated freight invoices into immediate liquidity, so the next trip is funded before the last one is even settled.</p>
+      <div class="stats">
+        <div class="stat"><b>24h</b><span>carrier payment time,<br>instead of 30+ days</span></div>
+        <div class="stat"><b>0</b><span>cost to shippers — they pay<br>on their usual terms</span></div>
+        <div class="stat"><b>2</b><span>operating hubs:<br>Dakar &amp; Abidjan</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="soft" id="product">
+    <div class="wrap">
+      <span class="tag">Product</span>
+      <h2>Aywa — the financial engine of West African logistics.</h2>
+      <p class="sub">Aywa is a freight-payment platform connecting shippers, carriers, and licensed partner banks. Carriers submit their invoice and signed proof of delivery from a phone; the shipper validates in one click; Aywa advances the funds. The carrier is paid within 24 hours, and the shipper settles on its usual 30/60/90-day terms.</p>
+      <div class="grid cols-3">
+        <div class="card">
+          <h3>For shippers</h3>
+          <p>Keep your payment terms and your cash. Your carriers get paid in 24 hours, your freight documents live in one dashboard, and every validation is time-stamped for audit.</p>
+        </div>
+        <div class="card">
+          <h3>For carriers</h3>
+          <p>No bank file, no collateral, no debt. Your delivery track record is enough. Upload an invoice and signed delivery note in two minutes — from any smartphone, even in low-coverage areas.</p>
+        </div>
+        <div class="card">
+          <h3>For the supply chain</h3>
+          <p>A carrier with cash is a truck that moves. Faster carrier payment means more accepted loads, fewer parked trucks, and a freight network that keeps flowing.</p>
+        </div>
+      </div>
+      <div class="product-band">
+        <div class="aywa-mark">Aywa<small>Available on the web and as a mobile app for carriers and shippers.</small></div>
+        <div class="product-links">
+          <a class="btn btn-accent" href="https://aywa.finance">aywa.finance</a>
+          <a class="btn btn-ghost" href="https://app.aywa.finance/login">Open the app</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <span class="tag">How it works</span>
+      <h2>Four steps, from delivery to payment.</h2>
+      <div class="grid cols-4">
+        <div class="card">
+          <span class="step-num">1</span>
+          <h3>Delivery signed</h3>
+          <p>The consignee signs the delivery note. The carrier photographs it and submits the invoice from the Aywa app.</p>
+        </div>
+        <div class="card">
+          <span class="step-num">2</span>
+          <h3>Shipper validates</h3>
+          <p>The shipper gets a notification on the dashboard and confirms in one click. The file moves to financing.</p>
+        </div>
+        <div class="card">
+          <span class="step-num">3</span>
+          <h3>Aywa advances the funds</h3>
+          <p>The payment is prepared and sent through a regulated partner bank. For the carrier it's an advance on a receivable — not a loan.</p>
+        </div>
+        <div class="card">
+          <span class="step-num">4</span>
+          <h3>Carrier paid in 24h</h3>
+          <p>The money lands in the carrier's account. The shipper settles with Aywa at its usual due date.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="soft" id="compliance">
+    <div class="wrap">
+      <span class="tag">Trust &amp; compliance</span>
+      <h2>Built for freight. Structured like a bank.</h2>
+      <p class="sub">Aywa operates within a strict regulatory framework, in partnership with licensed banking institutions in the West African Economic and Monetary Union (WAEMU).</p>
+      <div class="grid cols-4">
+        <div class="card">
+          <h3>Regulated partner banks</h3>
+          <p>Financing operations are carried through banks licensed by the BCEAO. Funds move through dedicated, tracked bank accounts.</p>
+        </div>
+        <div class="card">
+          <h3>Factoring, not debt</h3>
+          <p>Carriers assign a receivable; they don't borrow. Nothing is recorded as a loan on their balance sheet.</p>
+        </div>
+        <div class="card">
+          <h3>Full audit trail</h3>
+          <p>Every invoice, validation, and transfer is archived and time-stamped — available to you and your auditors at any time.</p>
+        </div>
+        <div class="card">
+          <h3>Data protection</h3>
+          <p>End-to-end encryption and strict access controls, in accordance with Senegal's Law 2008-12 and Côte d'Ivoire's Law 2013-450 on personal data.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <span class="tag">Contact</span>
+      <h2>Get in touch.</h2>
+      <p class="sub">Questions about ChargelPay Inc, the Aywa platform, or a partnership? Write to us — we reply within 48 business hours.</p>
+      <div class="offices">
+        <div class="office">
+          <h3>Registered office (US)</h3>
+          <p>ChargelPay Inc<br>[US registered address — Delaware]<br>United States</p>
+        </div>
+        <div class="office">
+          <h3>Dakar</h3>
+          <p>Immeuble Thiargane<br>Friendship 3<br>Dakar, Senegal</p>
+        </div>
+        <div class="office">
+          <h3>Abidjan</h3>
+          <p>Plateau, Avenue Dr Crozet<br>Immeuble XL<br>Abidjan, Côte d'Ivoire</p>
+        </div>
+      </div>
+      <p class="contact-line">Email: <a href="mailto:contact@chargelpay.com">contact@chargelpay.com</a></p>
+    </div>
+  </section>
+
+  <section class="soft" id="legal">
+    <div class="wrap legal-block">
+      <span class="tag">Legal</span>
+      <h2>Legal notice.</h2>
+      <h3>Company</h3>
+      <p>This website is published by ChargelPay Inc, a corporation incorporated in the State of Delaware, United States. ChargelPay Inc is the parent company of the Aywa platform and its operating entities in Senegal and Côte d'Ivoire.</p>
+      <h3>Not a bank</h3>
+      <p>ChargelPay Inc and Aywa are not banks and do not hold client deposits. All financing operations are carried out in partnership with licensed banking institutions regulated by the Central Bank of West African States (BCEAO).</p>
+      <h3>Privacy</h3>
+      <p>We collect only the information you choose to send us via email. Personal data processed on the Aywa platform is governed by the Aywa privacy notice, available at <a href="https://aywa.finance/avis-de-confidentialite">aywa.finance</a>. Processing complies with Senegal's Law No. 2008-12 and Côte d'Ivoire's Law No. 2013-450 on the protection of personal data.</p>
+      <h3>Intellectual property</h3>
+      <p>All content on this site — text, logos, and trademarks including "ChargelPay" and "Aywa" — is the property of ChargelPay Inc or its affiliates and may not be reproduced without prior written consent.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>© 2026 ChargelPay Inc. All rights reserved. · Dakar · Abidjan</div>
+    <div class="foot-links">
+      <a href="#legal">Legal notice</a>
+      <a href="https://aywa.finance">aywa.finance</a>
+      <a href="https://www.linkedin.com/company/aywa-finance/">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
